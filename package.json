@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "@types/node": "^20.5.6",
-    "content-type": "^1.0.5",
+    "content-type": "^2.0.0",
     "kuler": "^2.0.0",
     "node-fetch": "^3.3.2"
   }
